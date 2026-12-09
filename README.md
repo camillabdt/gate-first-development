@@ -18,7 +18,7 @@ são anexo do contrato**: o aceite de cada entrega passa a depender de um crité
 combinado antes de o trabalho começar.
 
 O trabalho se organiza em **oito portões**, critérios que precisam ser cumpridos antes de
-cada avanço: contrato, abertura do ciclo, Definição de Preparado, TDD, Pronto do item,
+cada avanço: contrato, abertura do ciclo, Critério de entrada na iteração, TDD, Pronto do item,
 Pronto da entrega, aditivo e homologação.
 
 ## Como usar a apresentação
